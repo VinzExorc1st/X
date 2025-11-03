@@ -1,0 +1,23 @@
+[
+  {
+    "username": "admin",
+    "password": "123",
+    "role": "admin",
+    "expiresAt": 1764340490803,
+    "createdAt": null
+  },
+  {
+    "username": "owner",
+    "password": "123",
+    "role": "owner",
+    "expiresAt": null,
+    "createdAt": null
+  },
+  {
+    "username": "user",
+    "password": "123",
+    "role": "user",
+    "expiresAt": 1764577534485,
+    "createdAt": 1761985534488
+  }
+]
